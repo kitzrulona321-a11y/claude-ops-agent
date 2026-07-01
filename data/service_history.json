@@ -1,0 +1,28 @@
+[
+  {
+    "customerId": "C-1042",
+    "records": [
+      { "date": "2025-12-14", "service": "Minor service (60,000 km)", "amount": 5200, "notes": "All clear. Next major service due ~90,000 km." },
+      { "date": "2025-06-02", "service": "Front brake pads", "amount": 4800, "notes": "Rotors still within spec." }
+    ]
+  },
+  {
+    "customerId": "C-2087",
+    "records": [
+      { "date": "2026-01-20", "service": "Oil change + multi-point inspection", "amount": 2400, "notes": "Front brake pads flagged at ~30% — advised replacement within 2 months." }
+    ]
+  },
+  {
+    "customerId": "C-3310",
+    "records": [
+      { "date": "2026-06-23", "service": "Transmission repair", "amount": 39500, "notes": "Replaced valve body + fluid service. Road-tested OK on pickup." },
+      { "date": "2025-11-05", "service": "Major service (100,000 km)", "amount": 14200, "notes": "" }
+    ]
+  },
+  {
+    "customerId": "C-4521",
+    "records": [
+      { "date": "2025-09-12", "service": "Aircon service (clean + recharge)", "amount": 3800, "notes": "" }
+    ]
+  }
+]

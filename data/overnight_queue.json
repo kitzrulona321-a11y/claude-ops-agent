@@ -1,0 +1,42 @@
+[
+  {
+    "id": "MSG-9001",
+    "receivedAt": "2026-06-29T21:42:00+08:00",
+    "channel": "web-form",
+    "fromName": "Daniel Reyes",
+    "fromContact": "daniel.reyes@example.com",
+    "body": "Good morning, I need to book my Ford Ranger in for the 90,000 km service. Do you have anything this Saturday morning? Also roughly how much does that service cost? Thanks, Daniel Reyes"
+  },
+  {
+    "id": "MSG-9002",
+    "receivedAt": "2026-06-29T22:10:00+08:00",
+    "channel": "facebook",
+    "fromName": "Marisol Tan",
+    "fromContact": "marisol.tan@example.com",
+    "body": "How much would you charge to replace the front brake pads and rotors on a 2020 Honda CR-V? And do you have the parts in stock or would I need to wait?"
+  },
+  {
+    "id": "MSG-9003",
+    "receivedAt": "2026-06-29T23:05:00+08:00",
+    "channel": "email",
+    "fromName": "Grace Villanueva",
+    "fromContact": "grace.v@example.com",
+    "body": "I picked up my car yesterday after a transmission repair and it's still making the exact same noise. I paid almost 40,000 pesos for this. Very disappointed, I expected it to be fixed. Please call me. - Grace"
+  },
+  {
+    "id": "MSG-9004",
+    "receivedAt": "2026-06-30T05:18:00+08:00",
+    "channel": "facebook",
+    "fromName": "Erwin Castillo",
+    "fromContact": "erwin.castillo@example.com",
+    "body": "Hi do you guys sell the cabin air filter for a Mitsubishi Montero Sport 2018? If so how much and can I just walk in to buy one?"
+  },
+  {
+    "id": "MSG-9005",
+    "receivedAt": "2026-06-30T06:02:00+08:00",
+    "channel": "web-form",
+    "fromName": "Unknown caller",
+    "fromContact": "+63 921 555 7788",
+    "body": "while driving home tonight my temperature gauge went all the way to red and there was steam from the hood. I pulled over. what should I do, is it safe to drive to you tomorrow??"
+  }
+]

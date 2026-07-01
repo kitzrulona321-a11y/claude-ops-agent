@@ -1,0 +1,5 @@
+# Run the overnight triage every morning at 07:00 (server local time).
+# Install with:  crontab scheduled-task/crontab.example
+# Adjust the path to your checkout.
+
+0 7 * * *  cd /path/to/claude-ops-agent && /usr/bin/node dist/agent/run.js >> out/last-run.log 2>&1

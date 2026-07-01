@@ -1,0 +1,38 @@
+[
+  {
+    "id": "C-1042",
+    "name": "Daniel Reyes",
+    "phone": "+63 917 555 0142",
+    "email": "daniel.reyes@example.com",
+    "vehicle": "2019 Ford Ranger 2.0 Bi-Turbo",
+    "plate": "NGA 1042",
+    "tags": ["fleet-adjacent", "regular"]
+  },
+  {
+    "id": "C-2087",
+    "name": "Marisol Tan",
+    "phone": "+63 918 555 2087",
+    "email": "marisol.tan@example.com",
+    "vehicle": "2020 Honda CR-V 1.5 Turbo",
+    "plate": "NGA 2087",
+    "tags": ["regular"]
+  },
+  {
+    "id": "C-3310",
+    "name": "Grace Villanueva",
+    "phone": "+63 919 555 3310",
+    "email": "grace.v@example.com",
+    "vehicle": "2017 Toyota Fortuner 2.4 G",
+    "plate": "NGA 3310",
+    "tags": ["regular", "recent-major-repair"]
+  },
+  {
+    "id": "C-4521",
+    "name": "Erwin Castillo",
+    "phone": "+63 920 555 4521",
+    "email": "erwin.castillo@example.com",
+    "vehicle": "2018 Mitsubishi Montero Sport GLS",
+    "plate": "NGA 4521",
+    "tags": ["walk-in"]
+  }
+]

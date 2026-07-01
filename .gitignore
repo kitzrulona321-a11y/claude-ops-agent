@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.env
+# Generated at runtime by the CRM tool / agent runner:
+data/crm_log.csv
+out/
+*.log

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-16"?>
+<!--
+  Windows Task Scheduler definition. Import with:
+    schtasks /Create /TN "Northgate Ops Agent" /XML scheduled-task\northgate-ops-agent.xml
+  Edit the <Command> path to point at run-agent.cmd in your checkout.
+  Runs the overnight triage daily at 07:00.
+-->
+<Task version="1.2" xmlns="http://schemas.microsoft.com/windows/2004/02/mit/task">
+  <RegistrationInfo>
+    <Description>Triage Northgate Auto's overnight message queue each morning.</Description>
+  </RegistrationInfo>
+  <Triggers>
+    <CalendarTrigger>
+      <StartBoundary>2026-01-01T07:00:00</StartBoundary>
+      <Enabled>true</Enabled>
+      <ScheduleByDay>
+        <DaysInterval>1</DaysInterval>
+      </ScheduleByDay>
+    </CalendarTrigger>
+  </Triggers>
+  <Settings>
+    <MultipleInstancesPolicy>IgnoreNew</MultipleInstancesPolicy>
+    <StartWhenAvailable>true</StartWhenAvailable>
+    <ExecutionTimeLimit>PT15M</ExecutionTimeLimit>
+  </Settings>
+  <Actions Context="Author">
+    <Exec>
+      <Command>C:\path\to\claude-ops-agent\scheduled-task\run-agent.cmd</Command>
+    </Exec>
+  </Actions>
+</Task>
